@@ -1,0 +1,17 @@
+private/
+evidence/
+reports/
+captures/
+*.png
+*.jpg
+*.webp
+*.xml
+*.log
+*.zip
+*.apk
+*.key
+.env*
+adbkey*
+__pycache__/
+Thumbs.db
+.DS_Store
